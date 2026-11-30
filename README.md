@@ -32,12 +32,12 @@ I like to understand systems from their source code outward — trace how compon
 The list below is synchronized with my GitHub profile pins. If GitHub's pin query is temporarily unavailable, the updater falls back to strong public projects instead of leaving a blank section.
 
 <!--START_SECTION:pinned-->
-- **[ep0ll/yardfile](https://api.github.com/repos/ep0ll/yardfile)** — A public project from my GitHub workspace. · ⭐ 1 · `Go`
-- **[ep0ll/mdoc-wygin](https://api.github.com/repos/ep0ll/mdoc-wygin)** — A public project from my GitHub workspace. · ⭐ 1 · `TypeScript`
-- **[ep0ll/astro-mdoc](https://api.github.com/repos/ep0ll/astro-mdoc)** — An Astro Integration With MarkDoc plugin that supports SSR rendering · ⭐ 1 · `JavaScript`
-- **[ep0ll/wygstro](https://api.github.com/repos/ep0ll/wygstro)** — A public project from my GitHub workspace. · ⭐ 1 · `Astro`
-- **[ep0ll/ep0ll](https://api.github.com/repos/ep0ll/ep0ll)** — A public project from my GitHub workspace. · ⭐ 0 · `Python`
-- **[ep0ll/nix-expr-lang](https://api.github.com/repos/ep0ll/nix-expr-lang)** — A public project from my GitHub workspace. · ⭐ 0 · `Rust`
+- **[ep0ll/yardfile](https://github.com/ep0ll/yardfile)** — A public project from my GitHub workspace. · ⭐ 1 · `Go`
+- **[ep0ll/mdoc-wygin](https://github.com/ep0ll/mdoc-wygin)** — A public project from my GitHub workspace. · ⭐ 1 · `TypeScript`
+- **[ep0ll/astro-mdoc](https://github.com/ep0ll/astro-mdoc)** — An Astro Integration With MarkDoc plugin that supports SSR rendering · ⭐ 1 · `JavaScript`
+- **[ep0ll/wygstro](https://github.com/ep0ll/wygstro)** — A public project from my GitHub workspace. · ⭐ 1 · `Astro`
+- **[ep0ll/nix-expr-lang](https://github.com/ep0ll/nix-expr-lang)** — A public project from my GitHub workspace. · ⭐ 0 · `Rust`
+- **[ep0ll/golark-go](https://github.com/ep0ll/golark-go)** — A public project from my GitHub workspace. · ⭐ 0 · `Go`
 
 <sub>GitHub's pin query was unavailable, so these are the strongest public, non-fork projects by stars and recent activity. The section switches to your exact pins when GraphQL access is available.</sub>
 <!--END_SECTION:pinned-->
@@ -119,5 +119,5 @@ A monthly record of public repositories, stars, forks, followers and merged cont
 ---
 
 <div align="center">
-<sub>Generated from GitHub API data · Last refreshed: <!--LAST_UPDATED-->2026-11-30 10:04 UTC<!--LAST_UPDATED--></sub>
+<sub>Generated from GitHub API data · Last refreshed: <!--LAST_UPDATED-->2026-11-30 10:05 UTC<!--LAST_UPDATED--></sub>
 </div>

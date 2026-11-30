@@ -2,14 +2,14 @@
 
 # Sai Kiran Maggidi
 
-**I build developer infrastructure and explore the machinery beneath software.**
+**I build developer tools and infrastructure, and explore how programming languages and systems work under the hood.**
 
 [GitHub](https://github.com/ep0ll) · [LinkedIn](https://www.linkedin.com/in/wygin) · [X](https://x.com/wygininc)
 
-[![Followers](https://img.shields.io/github/followers/ep0ll?style=flat-square&logo=github)](https://github.com/ep0ll?tab=followers)
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fep0ll&query=%24.public_repos&label=public%20repos&logo=github&style=flat-square)](https://github.com/ep0ll?tab=repositories)
-[![Profile views](https://komarev.com/ghpvc/?username=ep0ll&style=flat-square&color=blue)](https://github.com/ep0ll)
-[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-org%253Adexnore&query=%24.total_count&label=external%20merged%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)
+![Profile views](https://komarev.com/ghpvc/?username=ep0ll&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square)
+[![Followers](https://img.shields.io/github/followers/ep0ll?label=FOLLOWERS&style=flat-square&logo=github)](https://github.com/ep0ll?tab=followers)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fep0ll&query=%24.public_repos&label=PUBLIC%20REPOS&style=flat-square&logo=github)](https://github.com/ep0ll?tab=repositories)
+[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-org%253Adexnore&query=%24.total_count&label=EXTERNAL%20MERGED%20PRS&style=flat-square&logo=github)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)
 
 </div>
 
@@ -17,70 +17,97 @@
 
 ## About
 
-I like understanding systems from their source code outward: how parsers, type systems, interpreters, build engines, runtimes and operating-system primitives fit together. I then build tools and contribute fixes that turn that understanding into useful software.
+I'm interested in the layers that make software work: language syntax and semantics, type systems, interpreters, runtimes, build engines, containers and operating-system primitives. I enjoy reading implementation code, understanding the design trade-offs, and turning that understanding into practical developer tools.
 
-## Featured projects
+My work sits around two connected areas:
 
-These are the two repositories I have pinned on my GitHub profile. Repository facts such as stars, language and last commit are loaded from live badge endpoints; the project summaries explain the problem each project addresses.
+- **Programming-language infrastructure** — parsers, ASTs, type checking, interpreters, evaluation models and runtime design.
+- **Developer and systems infrastructure** — BuildKit, container image builds, Linux isolation, reproducible environments and composable tooling.
 
-### [dexnore/dexfile](https://github.com/dexnore/dexfile)
+## Current work
 
-**A BuildKit frontend that extends Dockerfile with a more expressive build language.**
+### [gointerp](https://github.com/ep0ll/gointerp) — Go AST interpreter
 
-Dockerfiles are good at describing sequential image builds, but complex build pipelines often end up scattering conditionals, reusable logic and orchestration across shell scripts and CI configuration. Dexfile keeps the build definition close to the image itself while adding higher-level constructs such as conditional execution, imports, functions, loops and process/build operations.
+Building an interpreter that uses the Go toolchain's parser, package loader and `go/types` for syntax and semantic analysis, then evaluates checked Go syntax through a typed runtime.
 
-- **Problem it solves:** makes complex, reusable and conditional container builds easier to express and maintain without replacing the Dockerfile foundation.
-- **Core technology:** Dockerfile syntax, BuildKit frontend, container image build graph.
-- **Key capabilities:** conditional stages, reusable/imported build logic, cache-aware builds, multiple outputs and rootless execution.
+**Focus:** runtime values and conversions, package loading, expressions/statements, function calls, native bindings and progressively broader Go language behavior.
 
-[![Stars](https://img.shields.io/github/stars/dexnore/dexfile?style=flat-square&logo=github)](https://github.com/dexnore/dexfile/stargazers)
-[![Forks](https://img.shields.io/github/forks/dexnore/dexfile?style=flat-square&logo=github)](https://github.com/dexnore/dexfile/network/members)
-[![Language](https://img.shields.io/github/languages/top/dexnore/dexfile?style=flat-square)](https://github.com/dexnore/dexfile)
+[![Stars](https://img.shields.io/github/stars/ep0ll/gointerp?style=flat-square)](https://github.com/ep0ll/gointerp/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/ep0ll/gointerp?style=flat-square)](https://github.com/ep0ll/gointerp/commits)
+
+### [nix-expr-lang](https://github.com/ep0ll/nix-expr-lang) — Embeddable Nix expression interpreter in Rust
+
+Developing a library-first Nix expression evaluator with lazy evaluation, memoized thunks, lexical closures and a host boundary for imports and native functions.
+
+**Focus:** language semantics, call-by-need evaluation, embedding, and explicit control over filesystem/network-facing host capabilities.
+
+[![Stars](https://img.shields.io/github/stars/ep0ll/nix-expr-lang?style=flat-square)](https://github.com/ep0ll/nix-expr-lang/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/ep0ll/nix-expr-lang?style=flat-square)](https://github.com/ep0ll/nix-expr-lang/commits)
+
+### [dexnore/dexfile](https://github.com/dexnore/dexfile) — A more expressive BuildKit frontend
+
+Dexfile extends Dockerfile with higher-level build logic while retaining Dockerfile compatibility. It targets the complexity that otherwise gets pushed into shell scripts and CI configuration.
+
+**Problem it addresses:** making container builds more modular, conditional, reusable and maintainable, with BuildKit's caching and execution model.
+
+[![Stars](https://img.shields.io/github/stars/dexnore/dexfile?style=flat-square)](https://github.com/dexnore/dexfile/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/dexnore/dexfile?style=flat-square)](https://github.com/dexnore/dexfile/commits)
 
-### [ep0ll/lumet](https://github.com/ep0ll/lumet)
+### [ep0ll/lumet](https://github.com/ep0ll/lumet) — Go APIs for BuildKit-oriented builds
 
-**A Go-based BuildKit frontend/toolkit for working with Dockerfile-style build instructions.**
+Lumet explores a structured Go interface for Dockerfile-style instructions and BuildKit frontend integration.
 
-Lumet builds on the BuildKit and Dexfile ecosystem and exposes build instructions as structured Go APIs, rather than requiring every integration to assemble raw Dockerfile text. Its codebase includes Dockerfile instruction types/handlers and a BuildKit frontend entry point.
+**Problem it addresses:** giving Go programs typed, composable build instructions instead of relying on hand-assembled Dockerfile strings and custom frontend plumbing.
 
-- **Problem it solves:** provides a programmatic Go surface for composing and integrating container build instructions with BuildKit, reducing the need to hand-build Dockerfile strings and frontend plumbing.
-- **Core technology:** Go, BuildKit gateway/frontend APIs, Dexfile and OCI/container image libraries.
-- **Key capabilities:** typed instruction representations, handler-based instruction application and BuildKit frontend integration.
-
-[![Stars](https://img.shields.io/github/stars/ep0ll/lumet?style=flat-square&logo=github)](https://github.com/ep0ll/lumet/stargazers)
-[![Forks](https://img.shields.io/github/forks/ep0ll/lumet?style=flat-square&logo=github)](https://github.com/ep0ll/lumet/network/members)
-[![Language](https://img.shields.io/github/languages/top/ep0ll/lumet?style=flat-square)](https://github.com/ep0ll/lumet)
+[![Stars](https://img.shields.io/github/stars/ep0ll/lumet?style=flat-square)](https://github.com/ep0ll/lumet/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/ep0ll/lumet?style=flat-square)](https://github.com/ep0ll/lumet/commits)
 
-## Open-source activity
+## Current exploration
 
-Only **merged pull requests authored by `ep0ll`** in repositories outside my personal account and the `dexnore` organization belong here. This intentionally excludes my own repositories and projects under my own organization.
+Alongside those repositories, I'm actively digging into:
 
-[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-org%253Adexnore&query=%24.total_count&label=merged%20external%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)
+- **Go internals:** `go/ast`, `go/types`, package loading, type identity, interface satisfaction, conversions, generics and runtime evaluation.
+- **Interpreter architecture:** tree-walk evaluators, environments/scopes, call frames, native function bridges, reflection and compatibility with Go semantics.
+- **Language implementation in Rust:** translating language-tooling concepts and designing parsers, evaluators and runtime abstractions in Rust.
+- **Execution isolation:** Linux namespaces, filesystem/network boundaries, DNS-aware egress restrictions and safer execution of user-provided code.
+- **Build systems:** BuildKit frontends, build graphs, cache behavior, OCI image formats and reproducible container builds.
 
-**[View the live, filtered list of merged external PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)**
+These are areas I'm exploring and prototyping; the repositories above are the concrete public projects.
 
-## Interests & technical focus
+## Open-source contributions
 
-My current public project signals point toward:
+This section is intentionally scoped to **merged pull requests authored by me** in repositories outside my personal account and outside the `dexnore` organization. It excludes PRs in my own repositories and repositories belonging to my organization.
 
-- **Programming languages:** Go, language tooling, ASTs, type systems, interpreters and evaluation.
-- **Build and container infrastructure:** BuildKit, Dockerfile frontends, OCI images, build graphs and caching.
-- **Systems engineering:** Linux, containers, runtime behavior and reproducible tooling.
-- **Developer infrastructure:** CI/CD, composable tools and open-source engineering.
+[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-org%253Adexnore&query=%24.total_count&label=MERGED%20EXTERNAL%20PRS&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)
 
-The language distribution below is generated from my public GitHub repositories and changes as those repositories change.
+**[Browse the live filtered list of merged external PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)**
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ep0ll&layout=compact&hide_border=true&langs_count=8)](https://github.com/ep0ll?tab=repositories)
+A few examples:
+- [Kubernetes ExternalDNS — align AWS record updates with record ownership](https://github.com/kubernetes-sigs/external-dns/pull/6897)
+- [Moby BuildKit — add Dexfile to the BuildKit README](https://github.com/moby/buildkit/pull/6812)
+- [Buildpacks Pack — builder environment configuration](https://github.com/buildpacks/pack/pull/1926)
+- [Buildpacks Docs — document builder environment configuration](https://github.com/buildpacks/docs/pull/622)
+
+## Interests & technologies
+
+**Languages and language tooling**  
+Go · Rust · ASTs · parsers · type systems · interpreters · lazy evaluation
+
+**Systems and infrastructure**  
+Linux · containers · namespaces · BuildKit · OCI · Dockerfile frontends · Nix
+
+**Engineering interests**  
+Runtime design · sandboxing · developer tooling · reproducible builds · open source
 
 ## GitHub overview
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=ep0ll&show_icons=true&hide_border=true&include_all_commits=true)](https://github.com/ep0ll)
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=ep0ll&hide_border=true&area=true&custom_title=GitHub%20activity)](https://github.com/ep0ll)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ep0ll&layout=compact&hide_border=true&langs_count=8)](https://github.com/ep0ll?tab=repositories)
+
+[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=ep0ll&hide_border=true&area=true&custom_title=GitHub%20contribution%20activity)](https://github.com/ep0ll)
 
 ---
 
 <div align="center">
-<sub>Live badges and cards are fetched by their image/API providers when GitHub renders this README. No scheduled workflow or README rewrite is required.</sub>
+<sub>Profile counters and repository badges are served by external image/API providers. GitHub caches README images, so counts may update with a short delay. No scheduled workflow rewrites this README.</sub>
 </div>

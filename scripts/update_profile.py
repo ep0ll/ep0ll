@@ -107,7 +107,7 @@ def pinned_repositories():
         repos.extend(batch)
         if len(batch) < 100:
             break
-    public_owned = [r for r in repos if not r.get("private") and not r.get("fork")]
+    public_owned = [r for r in repos if not r.get("private") and not r.get("fork") and r.get("full_name", "").lower() != f"{USER}/{USER}"]
     public_owned.sort(
         key=lambda r: (
             r.get("stargazers_count", 0),
@@ -127,7 +127,7 @@ def render_projects(repos, exact_pins: bool) -> str:
     lines = []
     for repo in repos:
         full_name = repo.get("nameWithOwner") or repo.get("full_name") or repo.get("name")
-        url = repo.get("url") or repo.get("html_url") or f"https://github.com/{full_name}"
+        url = repo.get("html_url") or repo.get("url") or f"https://github.com/{full_name}"
         description = safe_text(repo.get("description")) or "A public project from my GitHub workspace."
         stars = repo.get("stargazerCount", repo.get("stargazers_count", 0))
         language = (repo.get("primaryLanguage") or {}).get("name") or repo.get("language")

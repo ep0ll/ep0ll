@@ -2,122 +2,85 @@
 
 # Sai Kiran Maggidi
 
-**I explore how software works beneath the surface — then build tools to make those ideas real.**
+**I build developer infrastructure and explore the machinery beneath software.**
 
 [GitHub](https://github.com/ep0ll) · [LinkedIn](https://www.linkedin.com/in/wygin) · [X](https://x.com/wygininc)
 
-<!--START_SECTION:stats-->
-[![GitHub followers](https://img.shields.io/github/followers/ep0ll?style=social)](https://github.com/ep0ll?tab=followers)
-[![GitHub repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fep0ll&query=%24.public_repos&label=public%20repositories&logo=github)](https://github.com/ep0ll?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/ep0ll?style=flat-square&logo=github)](https://github.com/ep0ll?tab=followers)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fep0ll&query=%24.public_repos&label=public%20repos&logo=github&style=flat-square)](https://github.com/ep0ll?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=ep0ll&style=flat-square&color=blue)](https://github.com/ep0ll)
-<!--END_SECTION:stats-->
+[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-user%253Adexnore&query=%24.total_count&label=external%20merged%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-user%3Adexnore)
 
 </div>
 
 ---
 
-## What I work on
+## About
 
-I'm interested in the machinery beneath everyday software: programming languages, parsers, type systems, interpreters, runtimes, build systems and developer infrastructure.
-
-I like to understand systems from their source code outward — trace how components fit together, build smaller implementations to test the model, and contribute fixes and tooling back to real projects.
-
-- **Programming languages:** Go internals, ASTs, type checking, interpreters and evaluation.
-- **Systems & infrastructure:** build systems, containers, Linux, reproducible tooling and developer workflows.
-- **Go & Rust:** language tooling, runtime design and translating ideas between ecosystems.
-- **Open source:** focused fixes, tests, documentation and features across projects I use and study.
+I like understanding systems from their source code outward: how parsers, type systems, interpreters, build engines, runtimes and operating-system primitives fit together. I then build tools and contribute fixes that turn that understanding into useful software.
 
 ## Featured projects
 
-The updater reads my exact profile pins when the `GH_PROFILE_TOKEN` secret is configured. Until then, it automatically features six public, non-fork projects instead of showing an empty section.
+These are the two repositories I have pinned on my GitHub profile. Repository facts such as stars, language and last commit are loaded from live badge endpoints; the project summaries explain the problem each project addresses.
 
-<!--START_SECTION:pinned-->
-- **[ep0ll/yardfile](https://github.com/ep0ll/yardfile)** — A public project from my GitHub workspace. · ⭐ 1 · `Go`
-- **[ep0ll/mdoc-wygin](https://github.com/ep0ll/mdoc-wygin)** — A public project from my GitHub workspace. · ⭐ 1 · `TypeScript`
-- **[ep0ll/astro-mdoc](https://github.com/ep0ll/astro-mdoc)** — An Astro Integration With MarkDoc plugin that supports SSR rendering · ⭐ 1 · `JavaScript`
-- **[ep0ll/wygstro](https://github.com/ep0ll/wygstro)** — A public project from my GitHub workspace. · ⭐ 1 · `Astro`
-- **[ep0ll/nix-expr-lang](https://github.com/ep0ll/nix-expr-lang)** — A public project from my GitHub workspace. · ⭐ 0 · `Rust`
-- **[ep0ll/golark-go](https://github.com/ep0ll/golark-go)** — A public project from my GitHub workspace. · ⭐ 0 · `Go`
+### [dexnore/dexfile](https://github.com/dexnore/dexfile)
 
-<sub>GitHub's pin query was unavailable, so these are the strongest public, non-fork projects by stars and recent activity. The section switches to your exact pins when GraphQL access is available.</sub>
-<!--END_SECTION:pinned-->
+**A BuildKit frontend that extends Dockerfile with a more expressive build language.**
 
-## Open-source contributions
+Dockerfiles are good at describing sequential image builds, but complex build pipelines often end up scattering conditionals, reusable logic and orchestration across shell scripts and CI configuration. Dexfile keeps the build definition close to the image itself while adding higher-level constructs such as conditional execution, imports, functions, loops and process/build operations.
 
-Merged pull requests in repositories outside my own account. This section is generated from GitHub search and keeps a persistent ledger so previously discovered contributions remain visible.
+- **Problem it solves:** makes complex, reusable and conditional container builds easier to express and maintain without replacing the Dockerfile foundation.
+- **Core technology:** Dockerfile syntax, BuildKit frontend, container image build graph.
+- **Key capabilities:** conditional stages, reusable/imported build logic, cache-aware builds, multiple outputs and rootless execution.
 
-<!--START_SECTION:merged_prs-->
-- [fix(provider/awssd): align updates with record ownership](https://github.com/kubernetes-sigs/external-dns/pull/6897) — `kubernetes-sigs/external-dns`
-- [Add Dexfile: a buildkit frontend; to Buildkit README.md file](https://github.com/moby/buildkit/pull/6812) — `moby/buildkit`
-- [bug fixes and improvements](https://github.com/dexnore/dexfile/pull/4) — `dexnore/dexfile`
-- [typo: moby/buildkit => dexnore/dexfile](https://github.com/dexnore/dexfile/pull/2) — `dexnore/dexfile`
-- [add release tags](https://github.com/dexnore/dexfile/pull/1) — `dexnore/dexfile`
-- [WIP added pack manifest cli](https://github.com/husni-faiz/pack/pull/3) — `husni-faiz/pack`
-- [fix: layout image concurrency issue while saving](https://github.com/husni-faiz/imgutil/pull/3) — `husni-faiz/imgutil`
-- [Add Sai Kiran as Platform Contributor](https://github.com/buildpacks/community/pull/254) — `buildpacks/community`
-- [WIP added image-index methods](https://github.com/husni-faiz/imgutil/pull/2) — `husni-faiz/imgutil`
-- [Docs for new \[\[build.env\]\] table in builder.toml](https://github.com/buildpacks/docs/pull/622) — `buildpacks/docs`
-- [`pack builder create` should accept builder env config](https://github.com/buildpacks/pack/pull/1926) — `buildpacks/pack`
-- [added targets flag for buildpack new cli](https://github.com/buildpacks/pack/pull/1921) — `buildpacks/pack`
+[![Stars](https://img.shields.io/github/stars/dexnore/dexfile?style=flat-square&logo=github)](https://github.com/dexnore/dexfile/stargazers)
+[![Forks](https://img.shields.io/github/forks/dexnore/dexfile?style=flat-square&logo=github)](https://github.com/dexnore/dexfile/network/members)
+[![Language](https://img.shields.io/github/languages/top/dexnore/dexfile?style=flat-square)](https://github.com/dexnore/dexfile)
+[![Last commit](https://img.shields.io/github/last-commit/dexnore/dexfile?style=flat-square)](https://github.com/dexnore/dexfile/commits)
 
-<sub>12 external merged PRs tracked in this profile ledger. GitHub's search currently reports 46 merged PRs authored by me across all repositories; the ledger excludes repositories owned by ep0ll and preserves previously discovered entries.</sub>
-<!--END_SECTION:merged_prs-->
+### [ep0ll/lumet](https://github.com/ep0ll/lumet)
 
-## Recent activity
+**A Go-based BuildKit frontend/toolkit for working with Dockerfile-style build instructions.**
 
-Recent public GitHub events, including pushes, pull requests, issues and releases. GitHub's event stream is time-limited, so this is a rolling view rather than a complete lifetime history.
+Lumet builds on the BuildKit and Dexfile ecosystem and exposes build instructions as structured Go APIs, rather than requiring every integration to assemble raw Dockerfile text. Its codebase includes Dockerfile instruction types/handlers and a BuildKit frontend entry point.
 
-<!--START_SECTION:activity-->
-- 2026-11-28 · Pushed code in [ep0ll/nix](https://github.com/ep0ll/nix/commit/4b3ec2c1735ffba15493bb62cd674b49911f7c04)
-- 2026-11-28 · Created a branch, tag or repository in [ep0ll/nix](https://github.com/ep0ll/nix)
-- 2026-11-28 · Pushed code in [ep0ll/nix](https://github.com/ep0ll/nix/commit/54ee494d6d4d774da4591c5c29938171f27e2303)
-- 2026-11-24 · Pushed code in [ep0ll/nix-expr-lang](https://github.com/ep0ll/nix-expr-lang/commit/f8ad54826a8fcdfb0c5fcdb8a1be702a535a7137)
-- 2026-11-24 · Pushed code in [ep0ll/nix-expr-lang](https://github.com/ep0ll/nix-expr-lang/commit/82f4c282a38d9d32a066af9ddf79fe8a6d7836ce)
-- 2026-11-24 · Created a branch, tag or repository in [ep0ll/nix-expr-lang](https://github.com/ep0ll/nix-expr-lang)
-- 2026-11-24 · Pushed code in [ep0ll/golark-go](https://github.com/ep0ll/golark-go/commit/8f72e2e6019911925780b679474e5018db0ce855)
-- 2026-11-24 · Pushed code in [ep0ll/golark-go](https://github.com/ep0ll/golark-go/commit/74e7d05b480060018f5555b99bc82eb644f55d24)
-<!--END_SECTION:activity-->
+- **Problem it solves:** provides a programmatic Go surface for composing and integrating container build instructions with BuildKit, reducing the need to hand-build Dockerfile strings and frontend plumbing.
+- **Core technology:** Go, BuildKit gateway/frontend APIs, Dexfile and OCI/container image libraries.
+- **Key capabilities:** typed instruction representations, handler-based instruction application and BuildKit frontend integration.
 
-## Growth over time
+[![Stars](https://img.shields.io/github/stars/ep0ll/lumet?style=flat-square&logo=github)](https://github.com/ep0ll/lumet/stargazers)
+[![Forks](https://img.shields.io/github/forks/ep0ll/lumet?style=flat-square&logo=github)](https://github.com/ep0ll/lumet/network/members)
+[![Language](https://img.shields.io/github/languages/top/ep0ll/lumet?style=flat-square)](https://github.com/ep0ll/lumet)
+[![Last commit](https://img.shields.io/github/last-commit/ep0ll/lumet?style=flat-square)](https://github.com/ep0ll/lumet/commits)
 
-A monthly record of public repositories, stars, forks, followers and merged contributions. The first automated run establishes the baseline; later months make the trend visible.
+## Open-source activity
 
-<!--START_SECTION:growth-->
-![Followers](https://img.shields.io/github/followers/ep0ll?label=followers&logo=github&style=flat-square)
-![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fep0ll&query=%24.public_repos&label=public%20repos&logo=github&style=flat-square)
-![External PRs](https://img.shields.io/badge/external%20merged%20PRs-12-blue?style=flat-square)
+Only **merged pull requests authored by `ep0ll`** in repositories outside my personal account and the `dexnore` organization belong here. This intentionally excludes my own repositories and projects under my own organization.
 
-**Current snapshot (2026-11)**
+[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-user%253Adexnore&query=%24.total_count&label=merged%20external%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-user%3Adexnore)
 
-| Public repos | Owned projects (excluding forks) | Stars on owned projects | Forks | Followers | External merged PRs tracked |
-|---:|---:|---:|---:|---:|---:|
-| 102 | 37 | 4 | 1 | 7 | 12 |
+**[View the live, filtered list of merged external PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-user%3Adexnore)**
 
-### Monthly history
+## Interests & technical focus
 
-| Month | Public repos | Stars | Forks | Followers | External PRs |
-|---|---:|---:|---:|---:|---:|
-| 2026-11 | 102 | 4 | 1 | 7 | 12 |
+My current public project signals point toward:
 
-<sub>Snapshots are updated daily within the current month and retained month by month. The first snapshot establishes the baseline; the history grows from that point onward. Stars and forks are summed across non-fork repositories owned by this account.</sub>
-<!--END_SECTION:growth-->
+- **Programming languages:** Go, language tooling, ASTs, type systems, interpreters and evaluation.
+- **Build and container infrastructure:** BuildKit, Dockerfile frontends, OCI images, build graphs and caching.
+- **Systems engineering:** Linux, containers, runtime behavior and reproducible tooling.
+- **Developer infrastructure:** CI/CD, composable tools and open-source engineering.
 
-## Contribution activity
+The language distribution below is generated from my public GitHub repositories and changes as those repositories change.
 
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=ep0ll&hide_border=true&area=true&custom_title=Public%20GitHub%20activity)](https://github.com/ep0ll)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ep0ll&layout=compact&hide_border=true&langs_count=8)](https://github.com/ep0ll?tab=repositories)
+
+## GitHub overview
 
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=ep0ll&show_icons=true&hide_border=true&include_all_commits=true)](https://github.com/ep0ll)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ep0ll&layout=compact&hide_border=true)](https://github.com/ep0ll?tab=repositories)
-
-## Elsewhere
-
-- [LinkedIn](https://www.linkedin.com/in/wygin)
-- [X / Twitter](https://x.com/wygininc)
-- [All repositories](https://github.com/ep0ll?tab=repositories)
-- [Pull requests](https://github.com/pulls?q=is%3Apr+author%3Aep0ll)
+[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=ep0ll&hide_border=true&area=true&custom_title=GitHub%20activity)](https://github.com/ep0ll)
 
 ---
 
 <div align="center">
-<sub>Generated from GitHub API data · Last refreshed: <!--LAST_UPDATED-->2026-11-30 10:05 UTC<!--LAST_UPDATED--></sub>
+<sub>Live badges and cards are fetched by their image/API providers when GitHub renders this README. No scheduled workflow or README rewrite is required.</sub>
 </div>

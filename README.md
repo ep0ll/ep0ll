@@ -29,7 +29,7 @@ I like to understand systems from their source code outward — trace how compon
 
 ## Featured projects
 
-The list below is synchronized with my GitHub profile pins. If GitHub's pin query is temporarily unavailable, the updater falls back to strong public projects instead of leaving a blank section.
+The updater reads my exact profile pins when the `GH_PROFILE_TOKEN` secret is configured. Until then, it automatically features six public, non-fork projects instead of showing an empty section.
 
 <!--START_SECTION:pinned-->
 - **[ep0ll/yardfile](https://github.com/ep0ll/yardfile)** — A public project from my GitHub workspace. · ⭐ 1 · `Go`

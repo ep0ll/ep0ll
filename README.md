@@ -9,7 +9,7 @@
 [![Followers](https://img.shields.io/github/followers/ep0ll?style=flat-square&logo=github)](https://github.com/ep0ll?tab=followers)
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fep0ll&query=%24.public_repos&label=public%20repos&logo=github&style=flat-square)](https://github.com/ep0ll?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=ep0ll&style=flat-square&color=blue)](https://github.com/ep0ll)
-[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-user%253Adexnore&query=%24.total_count&label=external%20merged%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-user%3Adexnore)
+[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-org%253Adexnore&query=%24.total_count&label=external%20merged%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)
 
 </div>
 
@@ -57,9 +57,9 @@ Lumet builds on the BuildKit and Dexfile ecosystem and exposes build instruction
 
 Only **merged pull requests authored by `ep0ll`** in repositories outside my personal account and the `dexnore` organization belong here. This intentionally excludes my own repositories and projects under my own organization.
 
-[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-user%253Adexnore&query=%24.total_count&label=merged%20external%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-user%3Adexnore)
+[![External merged PRs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Aep0ll%2Bis%253Apr%2Bis%253Amerged%2B-user%253Aep0ll%2B-org%253Adexnore&query=%24.total_count&label=merged%20external%20PRs&logo=github&style=flat-square)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)
 
-**[View the live, filtered list of merged external PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-user%3Adexnore)**
+**[View the live, filtered list of merged external PRs →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Aep0ll+-user%3Aep0ll+-org%3Adexnore)**
 
 ## Interests & technical focus
 
